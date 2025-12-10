@@ -4,7 +4,7 @@ go 1.25.1
 
 require (
 	github.com/cilium/ebpf v0.19.0
-	github.com/containernetworking/plugins v1.8.0
+	github.com/containernetworking/plugins v1.9.0
 	github.com/google/go-cmp v0.7.0
 	github.com/prometheus/client_golang v1.23.2
 	github.com/prometheus/common v0.67.1
